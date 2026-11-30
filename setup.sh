@@ -34,6 +34,16 @@ else
     exit
 fi
 
+if command -v flatpak &> /dev/null;
+then
+    echo "Installing flathub (require for few apps)..."
+    flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo &> /dev/null;
+else
+    echo "Installing flatpak (require for few apps)..."
+    sudo $distro install -y flatpak
+    flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo &> /dev/null;
+
+
 
 echo "Choose option :"
 echo "1) Dev"
