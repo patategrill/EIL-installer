@@ -2,7 +2,8 @@
 
 ### Dev script :  
 - Spotify 
-- Chromium 
+- Chromium
+- Brave  
 - Git 
 - Vscode (and extension)
 - Python3 
@@ -11,6 +12,7 @@
 ### CTF script :  
 - Spotify
 - Chromium
+- Brave  
 - Ghidra
 - Wordlist
 - Wireshark
@@ -20,6 +22,7 @@
 ### Office Software script :  
 - Spotify
 - Chromium
+- Brave  
 - LibreOffice 
 - Obsidian
 - Okular (like Adobe acrobat)
