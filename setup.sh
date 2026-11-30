@@ -34,6 +34,8 @@ else
     exit
 fi
 
+
+
 if command -v flatpak &> /dev/null;
 then
     echo "Installing flathub (require for few apps)..."
