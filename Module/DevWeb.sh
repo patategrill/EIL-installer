@@ -73,7 +73,7 @@ then
         fi
     fi
 
-if [[ "install_docker" == true ]];
+if [[ "$install_docker" == true ]];
 then
     if command -v docker &> /dev/null;
     then
