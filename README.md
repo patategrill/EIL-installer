@@ -34,14 +34,12 @@ Kali Linux
 Parrot OS  
 Mint  
 Pop!_OS  
-Fedora  
-RHET  
-Rocky Linux  
+Fedora   
 OpenSuse
 
 **This program require an internet connection** and flatpak for few app, if you don't have flatpak on your device (and flathub) the programm will install it for you.  
-#### You must update your systeme before installation with the command :  
-On Debian, Ubuntu, Mint, Pop!_OS :
+### You must update your systeme before installation with the command :  
+On Debian, Ubuntu, Mint, Pop!_OS,... :
 
     sudo apt update
 
