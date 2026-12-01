@@ -41,6 +41,33 @@ then
     fi
 fi
 
+#brave
+if [[ "$install_brave" == true ]];
+then
+    if command -v Brave &> /dev/null;
+    then
+        echo "Brave is already install"
+    else
+        echo "Installing Brave..."
+        if command -v flatpak &> /dev/null;
+        then
+            flatpak install -y flathub com.brave.Browser &> /dev/null;
+        else
+        echo "Flatpak is not installed. Do you want to install it ? (y/n)"
+            read -r answer
+            if [[ "$answer" == "y" ]]; then
+                sudo $distro install -y flatpak &> /dev/null
+                sudo flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo &> /dev/null
+                flatpak install -y flathub com.brave.Browser &> /dev/null
+                echo 'alias brave=flatpak run com.brave.Browser' >> ~/.bashrc
+                source ~/.bashrc
+            else
+                echo "Brave installation skipped"
+    fi
+    echo "Brave installation successfull"
+fi
+
+
 
 #libreOffice
 if [[ "$install_LibreOffice" == true ]]; then
