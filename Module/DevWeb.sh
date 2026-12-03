@@ -80,5 +80,6 @@ then
         echo "Docker is already install"
     else
         echo "Installing Docker..."
+        sudo $distro install -y docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin 
     fi
 fi
